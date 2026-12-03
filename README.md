@@ -30,6 +30,8 @@
 
 <img src="./assets/stack.svg" alt="Tech stack" width="100%"/>
 
+<img src="./assets/achievements.svg" alt="Achievements" width="100%"/>
+
 </div>
 
 ## 📬 Let's connect
