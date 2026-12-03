@@ -19,6 +19,8 @@
 
 <div align="center">
 
+> 💜 *Dream Bigger · Code Better · Grow Together*
+
 <img src="./assets/about.svg" alt="About me" width="100%"/>
 
 <img src="./assets/projects.svg" alt="Projects" width="100%"/>
